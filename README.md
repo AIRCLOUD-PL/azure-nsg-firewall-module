@@ -46,7 +46,7 @@ All inputs and outputs are listed in the generated reference below ([Inputs](#in
 
 ```hcl
 module "firewall" {
-  source = "git::https://github.com/AIRCLOUD-PL/azure-firewall-module.git?ref=v2.0.0"
+  source = "git::https://github.com/AIRCLOUD-PL/azure-nsg-firewall-module.git?ref=v2.0.0"
 
   name                = "fw-prod-westeurope-001"
   location            = "westeurope"
@@ -68,7 +68,7 @@ module "firewall" {
 
 ```hcl
 module "firewall" {
-  source = "git::https://github.com/AIRCLOUD-PL/azure-firewall-module.git?ref=v2.0.0"
+  source = "git::https://github.com/AIRCLOUD-PL/azure-nsg-firewall-module.git?ref=v2.0.0"
 
   name                = "fw-prod-westeurope-001"
   location            = "westeurope"
@@ -182,7 +182,7 @@ module "firewall" {
 
 ```hcl
 module "firewall_premium" {
-  source = "git::https://github.com/AIRCLOUD-PL/azure-firewall-module.git?ref=v2.0.0"
+  source = "git::https://github.com/AIRCLOUD-PL/azure-nsg-firewall-module.git?ref=v2.0.0"
 
   name                = "fw-prod-westeurope-001"
   location            = "westeurope"
